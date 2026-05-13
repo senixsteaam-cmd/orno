@@ -1,0 +1,2 @@
+"""aiogram control bot entrypoint."""
+
